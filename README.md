@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img width="503" height="360" alt="image" src="https://github.com/user-attachments/assets/a0658f5e-9893-4da9-b613-e5911dc13a14" />
 
 <!--
 **donastario/donastario** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
